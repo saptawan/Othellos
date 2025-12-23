@@ -1,0 +1,230 @@
+Using default configuration
+Experiment: othello_glimpse_default
+
+Experiment: othello_glimpse_default
+Description: Default configuration for Othello glimpse-based attention model
+
+Model Architecture:
+  - Embedding dim: 128
+  - Transformer: 2 layers, 4 heads
+  - Glimpses: 3 per step, (3, 3) window
+  - Max steps: 3
+
+Training:
+  - Batch size: 64
+  - Learning rate: 0.0001
+  - Epochs: 50
+  - Loss weights: policy=1.0, value=0.5
+
+Configuration saved to checkpoints/config.json
+Using device: cuda
+GPU: NVIDIA GeForce RTX 4080 SUPER
+CUDA version: 11.8
+Dataset: 10000 total, 9000 train, 1000 val
+Batches per epoch: 141 train, 16 val
+Model parameters: 640,004 total, 640,004 trainable
+
+=== Starting Training ===
+Epochs: 50
+Starting from epoch: 1
+[Epoch   1] [Step    100] Loss: 0.0343 Policy: 0.0000 Value: 0.0663 LR: 1.00e-05
+
+[Epoch 1 Summary]
+Train - Loss: 0.0324 Policy: 0.0000 Value: 0.0626
+Val   - Loss: 0.0233 Accuracy: 1.000
+[Epoch   2] [Step    200] Loss: 0.0209 Policy: 0.0000 Value: 0.0395 LR: 2.00e-05
+
+[Epoch 2 Summary]
+Train - Loss: 0.0153 Policy: 0.0000 Value: 0.0284
+Val   - Loss: 0.0061 Accuracy: 1.000
+[Epoch   3] [Step    300] Loss: 0.0074 Policy: 0.0000 Value: 0.0126 LR: 3.00e-05
+[Epoch   3] [Step    400] Loss: 0.0066 Policy: 0.0000 Value: 0.0109 LR: 4.00e-05
+
+[Epoch 3 Summary]
+Train - Loss: 0.0065 Policy: 0.0000 Value: 0.0107
+Val   - Loss: 0.0048 Accuracy: 1.000
+[Epoch   4] [Step    500] Loss: 0.0057 Policy: 0.0000 Value: 0.0091 LR: 5.00e-05
+
+[Epoch 4 Summary]
+Train - Loss: 0.0056 Policy: 0.0000 Value: 0.0089
+Val   - Loss: 0.0061 Accuracy: 1.000
+[Epoch   5] [Step    600] Loss: 0.0053 Policy: 0.0000 Value: 0.0084 LR: 6.00e-05
+[Epoch   5] [Step    700] Loss: 0.0052 Policy: 0.0000 Value: 0.0082 LR: 7.00e-05
+
+[Epoch 5 Summary]
+Train - Loss: 0.0052 Policy: 0.0000 Value: 0.0082
+Val   - Loss: 0.0041 Accuracy: 1.000
+[Epoch   6] [Step    800] Loss: 0.0049 Policy: 0.0000 Value: 0.0076 LR: 8.00e-05
+
+[Epoch 6 Summary]
+Train - Loss: 0.0050 Policy: 0.0000 Value: 0.0077
+Val   - Loss: 0.0044 Accuracy: 1.000
+[Epoch   7] [Step    900] Loss: 0.0054 Policy: 0.0000 Value: 0.0086 LR: 9.00e-05
+
+[Epoch 7 Summary]
+Train - Loss: 0.0051 Policy: 0.0000 Value: 0.0079
+Val   - Loss: 0.0051 Accuracy: 1.000
+[Epoch   8] [Step   1000] Loss: 0.0044 Policy: 0.0000 Value: 0.0066 LR: 1.00e-04
+[Validation] Loss: 0.0039 Accuracy: 1.000
+✓ New best model saved
+[Epoch   8] [Step   1100] Loss: 0.0046 Policy: 0.0000 Value: 0.0070 LR: 9.99e-05
+
+[Epoch 8 Summary]
+Train - Loss: 0.0045 Policy: 0.0000 Value: 0.0068
+Val   - Loss: 0.0037 Accuracy: 1.000
+[Epoch   9] [Step   1200] Loss: 0.0042 Policy: 0.0000 Value: 0.0061 LR: 9.97e-05
+
+[Epoch 9 Summary]
+Train - Loss: 0.0041 Policy: 0.0000 Value: 0.0060
+Val   - Loss: 0.0040 Accuracy: 1.000
+[Epoch  10] [Step   1300] Loss: 0.0040 Policy: 0.0000 Value: 0.0058 LR: 9.94e-05
+[Epoch  10] [Step   1400] Loss: 0.0041 Policy: 0.0000 Value: 0.0059 LR: 9.89e-05
+
+[Epoch 10 Summary]
+Train - Loss: 0.0041 Policy: 0.0000 Value: 0.0060
+Val   - Loss: 0.0037 Accuracy: 1.000
+[Epoch  11] [Step   1500] Loss: 0.0039 Policy: 0.0000 Value: 0.0056 LR: 9.83e-05
+
+[Epoch 11 Summary]
+Train - Loss: 0.0039 Policy: 0.0000 Value: 0.0056
+Val   - Loss: 0.0037 Accuracy: 1.000
+[Epoch  12] [Step   1600] Loss: 0.0040 Policy: 0.0000 Value: 0.0058 LR: 9.76e-05
+
+[Epoch 12 Summary]
+Train - Loss: 0.0041 Policy: 0.0000 Value: 0.0059
+Val   - Loss: 0.0037 Accuracy: 1.000
+[Epoch  13] [Step   1700] Loss: 0.0037 Policy: 0.0000 Value: 0.0051 LR: 9.68e-05
+[Epoch  13] [Step   1800] Loss: 0.0038 Policy: 0.0000 Value: 0.0054 LR: 9.58e-05
+
+[Epoch 13 Summary]
+Train - Loss: 0.0039 Policy: 0.0000 Value: 0.0055
+Val   - Loss: 0.0036 Accuracy: 1.000
+[Epoch  14] [Step   1900] Loss: 0.0039 Policy: 0.0000 Value: 0.0056 LR: 9.47e-05
+
+[Epoch 14 Summary]
+Train - Loss: 0.0039 Policy: 0.0000 Value: 0.0055
+Val   - Loss: 0.0036 Accuracy: 1.000
+[Epoch  15] [Step   2000] Loss: 0.0043 Policy: 0.0000 Value: 0.0063 LR: 9.35e-05
+[Validation] Loss: 0.0039 Accuracy: 1.000
+[Epoch  15] [Step   2100] Loss: 0.0040 Policy: 0.0000 Value: 0.0057 LR: 9.21e-05
+
+[Epoch 15 Summary]
+Train - Loss: 0.0039 Policy: 0.0000 Value: 0.0056
+Val   - Loss: 0.0036 Accuracy: 1.000
+[Epoch  16] [Step   2200] Loss: 0.0039 Policy: 0.0000 Value: 0.0055 LR: 9.07e-05
+
+[Epoch 16 Summary]
+Train - Loss: 0.0038 Policy: 0.0000 Value: 0.0054
+Val   - Loss: 0.0036 Accuracy: 1.000
+[Epoch  17] [Step   2300] Loss: 0.0038 Policy: 0.0000 Value: 0.0053 LR: 8.91e-05
+
+[Epoch 17 Summary]
+Train - Loss: 0.0037 Policy: 0.0000 Value: 0.0052
+Val   - Loss: 0.0037 Accuracy: 1.000
+[Epoch  18] [Step   2400] Loss: 0.0034 Policy: 0.0000 Value: 0.0045 LR: 8.75e-05
+[Epoch  18] [Step   2500] Loss: 0.0039 Policy: 0.0000 Value: 0.0055 LR: 8.57e-05
+
+[Epoch 18 Summary]
+Train - Loss: 0.0038 Policy: 0.0000 Value: 0.0054
+Val   - Loss: 0.0040 Accuracy: 1.000
+[Epoch  19] [Step   2600] Loss: 0.0037 Policy: 0.0000 Value: 0.0052 LR: 8.39e-05
+
+[Epoch 19 Summary]
+Train - Loss: 0.0038 Policy: 0.0000 Value: 0.0054
+Val   - Loss: 0.0042 Accuracy: 1.000
+[Epoch  20] [Step   2700] Loss: 0.0040 Policy: 0.0000 Value: 0.0058 LR: 8.19e-05
+[Epoch  20] [Step   2800] Loss: 0.0037 Policy: 0.0000 Value: 0.0051 LR: 7.99e-05
+
+[Epoch 20 Summary]
+Train - Loss: 0.0036 Policy: 0.0000 Value: 0.0050
+Val   - Loss: 0.0037 Accuracy: 1.000
+[Epoch  21] [Step   2900] Loss: 0.0038 Policy: 0.0000 Value: 0.0054 LR: 7.78e-05
+
+[Epoch 21 Summary]
+Train - Loss: 0.0038 Policy: 0.0000 Value: 0.0053
+Val   - Loss: 0.0038 Accuracy: 1.000
+[Epoch  22] [Step   3000] Loss: 0.0036 Policy: 0.0000 Value: 0.0050 LR: 7.56e-05
+[Validation] Loss: 0.0037 Accuracy: 1.000
+✓ New best model saved
+[Epoch  22] [Step   3100] Loss: 0.0037 Policy: 0.0000 Value: 0.0051 LR: 7.34e-05
+
+[Epoch 22 Summary]
+Train - Loss: 0.0037 Policy: 0.0000 Value: 0.0051
+Val   - Loss: 0.0036 Accuracy: 1.000
+[Epoch  23] [Step   3200] Loss: 0.0035 Policy: 0.0000 Value: 0.0048 LR: 7.11e-05
+
+[Epoch 23 Summary]
+Train - Loss: 0.0036 Policy: 0.0000 Value: 0.0049
+Val   - Loss: 0.0035 Accuracy: 1.000
+[Epoch  24] [Step   3300] Loss: 0.0037 Policy: 0.0000 Value: 0.0051 LR: 6.87e-05
+
+[Epoch 24 Summary]
+Train - Loss: 0.0037 Policy: 0.0000 Value: 0.0051
+Val   - Loss: 0.0035 Accuracy: 1.000
+[Epoch  25] [Step   3400] Loss: 0.0036 Policy: 0.0000 Value: 0.0050 LR: 6.63e-05
+[Epoch  25] [Step   3500] Loss: 0.0036 Policy: 0.0000 Value: 0.0049 LR: 6.38e-05
+
+[Epoch 25 Summary]
+Train - Loss: 0.0036 Policy: 0.0000 Value: 0.0049
+Val   - Loss: 0.0035 Accuracy: 1.000
+[Epoch  26] [Step   3600] Loss: 0.0035 Policy: 0.0000 Value: 0.0048 LR: 6.13e-05
+
+[Epoch 26 Summary]
+Train - Loss: 0.0035 Policy: 0.0000 Value: 0.0048
+Val   - Loss: 0.0035 Accuracy: 1.000
+[Epoch  27] [Step   3700] Loss: 0.0036 Policy: 0.0000 Value: 0.0049 LR: 5.88e-05
+[Epoch  27] [Step   3800] Loss: 0.0035 Policy: 0.0000 Value: 0.0048 LR: 5.63e-05
+
+[Epoch 27 Summary]
+Train - Loss: 0.0035 Policy: 0.0000 Value: 0.0048
+Val   - Loss: 0.0036 Accuracy: 1.000
+[Epoch  28] [Step   3900] Loss: 0.0035 Policy: 0.0000 Value: 0.0048 LR: 5.37e-05
+
+[Epoch 28 Summary]
+Train - Loss: 0.0035 Policy: 0.0000 Value: 0.0048
+Val   - Loss: 0.0037 Accuracy: 1.000
+[Epoch  29] [Step   4000] Loss: 0.0035 Policy: 0.0000 Value: 0.0047 LR: 5.11e-05
+[Validation] Loss: 0.0035 Accuracy: 1.000
+✓ New best model saved
+
+[Epoch 29 Summary]
+Train - Loss: 0.0036 Policy: 0.0000 Value: 0.0049
+Val   - Loss: 0.0035 Accuracy: 1.000
+[Epoch  30] [Step   4100] Loss: 0.0032 Policy: 0.0000 Value: 0.0042 LR: 4.86e-05
+[Epoch  30] [Step   4200] Loss: 0.0035 Policy: 0.0000 Value: 0.0047 LR: 4.60e-05
+
+[Epoch 30 Summary]
+Train - Loss: 0.0035 Policy: 0.0000 Value: 0.0047
+Val   - Loss: 0.0035 Accuracy: 1.000
+[Epoch  31] [Step   4300] Loss: 0.0035 Policy: 0.0000 Value: 0.0047 LR: 4.35e-05
+
+[Epoch 31 Summary]
+Train - Loss: 0.0034 Policy: 0.0000 Value: 0.0046
+Val   - Loss: 0.0036 Accuracy: 1.000
+[Epoch  32] [Step   4400] Loss: 0.0034 Policy: 0.0000 Value: 0.0045 LR: 4.09e-05
+[Epoch  32] [Step   4500] Loss: 0.0035 Policy: 0.0000 Value: 0.0047 LR: 3.84e-05
+
+[Epoch 32 Summary]
+Train - Loss: 0.0035 Policy: 0.0000 Value: 0.0047
+Val   - Loss: 0.0040 Accuracy: 1.000
+[Epoch  33] [Step   4600] Loss: 0.0035 Policy: 0.0000 Value: 0.0048 LR: 3.59e-05
+
+[Epoch 33 Summary]
+Train - Loss: 0.0035 Policy: 0.0000 Value: 0.0047
+Val   - Loss: 0.0035 Accuracy: 1.000
+[Epoch  34] [Step   4700] Loss: 0.0034 Policy: 0.0000 Value: 0.0046 LR: 3.35e-05
+
+[Epoch 34 Summary]
+Train - Loss: 0.0034 Policy: 0.0000 Value: 0.0045
+Val   - Loss: 0.0036 Accuracy: 1.000
+[Epoch  35] [Step   4800] Loss: 0.0034 Policy: 0.0000 Value: 0.0046 LR: 3.11e-05
+[Epoch  35] [Step   4900] Loss: 0.0034 Policy: 0.0000 Value: 0.0046 LR: 2.88e-05
+
+[Epoch 35 Summary]
+Train - Loss: 0.0034 Policy: 0.0000 Value: 0.0046
+Val   - Loss: 0.0035 Accuracy: 1.000
+[Epoch  36] [Step   5000] Loss: 0.0033 Policy: 0.0000 Value: 0.0044 LR: 2.65e-05
+[Validation] Loss: 0.0035 Accuracy: 1.000
+✓ New best model saved
+
+Training failed with error: 'WarmupCosineScheduler' object has no attribute 'state_dict'

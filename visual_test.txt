@@ -1,0 +1,93 @@
+✓ Loaded model from checkpoints/final_model.pt on cuda
+✓ Model has 640,004 parameters
+✓ Loaded 20 test cases from /home/ss21302/ダウンロード/Egaroucid_console/AttentionPointContext/2_test_data.json
+✓ Testing on first 20 cases
+✓ Saving visualizations to results
+
+Testing case 1/20 (ID: 0)
+✓ Saved visualization to results/case_0.png
+  ✓ Predicted: H8, Correct: H8, Confidence: 0.854, Steps: 1
+
+Testing case 2/20 (ID: 1)
+✓ Saved visualization to results/case_1.png
+  ✗ Predicted: C7, Correct: G4, Confidence: 0.914, Steps: 1
+
+Testing case 3/20 (ID: 2)
+✓ Saved visualization to results/case_2.png
+  ✓ Predicted: H5, Correct: H5, Confidence: 0.956, Steps: 1
+
+Testing case 4/20 (ID: 3)
+✓ Saved visualization to results/case_3.png
+  ✓ Predicted: H1, Correct: H1, Confidence: 0.824, Steps: 1
+
+Testing case 5/20 (ID: 4)
+✓ Saved visualization to results/case_4.png
+  ✓ Predicted: H1, Correct: H1, Confidence: 1.000, Steps: 1
+
+Testing case 6/20 (ID: 5)
+✓ Saved visualization to results/case_5.png
+  ✗ Predicted: A5, Correct: F7, Confidence: 0.579, Steps: 3
+
+Testing case 7/20 (ID: 6)
+✓ Saved visualization to results/case_6.png
+  ✓ Predicted: H6, Correct: H6, Confidence: 0.646, Steps: 3
+
+Testing case 8/20 (ID: 7)
+✓ Saved visualization to results/case_7.png
+  ✓ Predicted: F1, Correct: F1, Confidence: 0.963, Steps: 1
+
+Testing case 9/20 (ID: 8)
+✓ Saved visualization to results/case_8.png
+  ✓ Predicted: B4, Correct: B4, Confidence: 0.875, Steps: 1
+
+Testing case 10/20 (ID: 9)
+✓ Saved visualization to results/case_9.png
+  ✓ Predicted: H7, Correct: H7, Confidence: 1.000, Steps: 1
+
+Testing case 11/20 (ID: 10)
+✓ Saved visualization to results/case_10.png
+  ✓ Predicted: G8, Correct: G8, Confidence: 1.000, Steps: 1
+
+Testing case 12/20 (ID: 11)
+✓ Saved visualization to results/case_11.png
+  ✓ Predicted: F2, Correct: F2, Confidence: 0.766, Steps: 1
+
+Testing case 13/20 (ID: 12)
+✓ Saved visualization to results/case_12.png
+  ✓ Predicted: A5, Correct: A5, Confidence: 0.878, Steps: 1
+
+Testing case 14/20 (ID: 13)
+✓ Saved visualization to results/case_13.png
+  ✓ Predicted: A7, Correct: A7, Confidence: 1.000, Steps: 1
+
+Testing case 15/20 (ID: 14)
+✓ Saved visualization to results/case_14.png
+  ✗ Predicted: G2, Correct: A4, Confidence: 0.865, Steps: 1
+
+Testing case 16/20 (ID: 15)
+✓ Saved visualization to results/case_15.png
+  ✓ Predicted: A8, Correct: A8, Confidence: 1.000, Steps: 1
+
+Testing case 17/20 (ID: 16)
+✓ Saved visualization to results/case_16.png
+  ✓ Predicted: A8, Correct: A8, Confidence: 0.793, Steps: 1
+
+Testing case 18/20 (ID: 17)
+✓ Saved visualization to results/case_17.png
+  ✗ Predicted: F2, Correct: H8, Confidence: 0.946, Steps: 1
+
+Testing case 19/20 (ID: 18)
+✓ Saved visualization to results/case_18.png
+  ✓ Predicted: H6, Correct: H6, Confidence: 1.000, Steps: 1
+
+Testing case 20/20 (ID: 19)
+✓ Saved visualization to results/case_19.png
+  ✓ Predicted: H1, Correct: H1, Confidence: 0.908, Steps: 1
+
+==================================================
+TEST SUMMARY
+==================================================
+Accuracy: 16/20 (80.0%)
+Average confidence: 0.888
+Average attention steps: 1.2
+✓ Saved results summary to results/test_results.json

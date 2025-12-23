@@ -1,0 +1,119 @@
+{
+  "model": {
+    "input": {
+      "board_size": [
+        8,
+        8
+      ],
+      "in_channels": 4,
+      "embed_dim": 128,
+      "patch_size": 1,
+      "include_cls": true,
+      "perspective_norm": true
+    },
+    "transformer": {
+      "embed_dim": 128,
+      "n_heads": 4,
+      "mlp_dim": 256,
+      "depth": 2,
+      "dropout": 0.1
+    },
+    "global_summary": {
+      "embed_dim": 128
+    },
+    "glimpse": {
+      "K": 3,
+      "glimpse_hw": [
+        3,
+        3
+      ],
+      "straight_through": true,
+      "local_hidden_dim": 128
+    },
+    "controller": {
+      "embed_dim": 128,
+      "hidden_dim": 128
+    },
+    "glimpse_loop": {
+      "embed_dim": 128,
+      "n_heads": 4,
+      "K": 3,
+      "glimpse_hw": [
+        3,
+        3
+      ],
+      "board_size": [
+        8,
+        8
+      ],
+      "T": 3,
+      "conf_threshold": 0.85,
+      "conf_method": "entropy"
+    }
+  },
+  "loss": {
+    "policy_loss_weight": 1.0,
+    "value_loss_weight": 0.5,
+    "density_loss_weight": 0.1,
+    "mobility_loss_weight": 0.1,
+    "proposal_loss_weight": 0.2,
+    "confidence_reg_weight": 0.05,
+    "glimpse_diversity_weight": 0.02,
+    "policy_loss_type": "cross_entropy",
+    "value_loss_type": "mse",
+    "label_smoothing": 0.0,
+    "focal_alpha": 1.0,
+    "focal_gamma": 2.0,
+    "huber_delta": 1.0,
+    "confidence_target": 0.85,
+    "diversity_temperature": 0.1,
+    "auxiliary_loss_decay": 0.99
+  },
+  "optimizer": {
+    "learning_rate": 0.0001,
+    "weight_decay": 1e-05,
+    "optimizer_type": "adamw",
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "eps": 1e-08,
+    "momentum": 0.9,
+    "nesterov": true,
+    "scheduler_type": "warmup_cosine",
+    "warmup_steps": 1000,
+    "max_steps": 100000,
+    "min_lr_ratio": 0.01,
+    "step_size": 10000,
+    "gamma": 0.5,
+    "exp_gamma": 0.99
+  },
+  "regularization": {
+    "gradient_clip_norm": 1.0,
+    "gradient_clip_type": "norm",
+    "dropout_rate": 0.1,
+    "early_stop_patience": 10,
+    "early_stop_min_delta": 0.0001,
+    "early_stop_mode": "min",
+    "restore_best_weights": true
+  },
+  "training": {
+    "batch_size": 64,
+    "num_epochs": 50,
+    "validation_split": 0.1,
+    "shuffle_train": true,
+    "num_workers": 4,
+    "pin_memory": true,
+    "device": "auto",
+    "mixed_precision": true,
+    "log_interval": 100,
+    "eval_interval": 1000,
+    "save_interval": 5000,
+    "save_best_only": true,
+    "normalize_values": true,
+    "value_normalization_factor": 64.0
+  },
+  "experiment_name": "othello_glimpse_default",
+  "description": "Default configuration for Othello glimpse-based attention model",
+  "tags": [],
+  "seed": 42,
+  "deterministic": true
+}
